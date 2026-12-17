@@ -1,0 +1,100 @@
+{
+  "entities": {
+    "VibeProject": {
+      "title": "VibeProject",
+      "description": "A portable web/UI vibe coding project created and iterated with Gemini AI.",
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "description": "Project display title (1-80 characters)."
+        },
+        "description": {
+          "type": "string",
+          "description": "Short summary of the generated app or prototype (0-300 characters)."
+        },
+        "framework": {
+          "type": "string",
+          "description": "Target web stack label (e.g. HTML5 + CSS + JS)."
+        },
+        "htmlCode": {
+          "type": "string",
+          "description": "Complete self-contained HTML/CSS/JS source rendered in live WebView preview."
+        },
+        "lastPrompt": {
+          "type": "string",
+          "description": "Most recent user prompt applied to the project."
+        },
+        "messageCount": {
+          "type": "integer",
+          "description": "Total number of conversation messages recorded in the project."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the project was created (FieldValue.serverTimestamp())."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the project was last modified (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": [
+        "title",
+        "description",
+        "framework",
+        "htmlCode",
+        "lastPrompt",
+        "messageCount",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "VibeMessage": {
+      "title": "VibeMessage",
+      "description": "An immutable prompt or AI assistant reply message within a VibeProject.",
+      "type": "object",
+      "properties": {
+        "role": {
+          "type": "string",
+          "enum": ["user", "assistant"],
+          "description": "Author role of the message."
+        },
+        "content": {
+          "type": "string",
+          "description": "Message text or AI summary (1-10000 characters)."
+        },
+        "codeApplied": {
+          "type": "boolean",
+          "description": "Whether this assistant message updated the project HTML code."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the message was created (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": [
+        "role",
+        "content",
+        "codeApplied",
+        "createdAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/projects/{projectId}": {
+      "schema": {
+        "$ref": "#/entities/VibeProject"
+      },
+      "description": "User-owned Vibe Code Studio projects synced across devices."
+    },
+    "/users/{userId}/projects/{projectId}/messages/{messageId}": {
+      "schema": {
+        "$ref": "#/entities/VibeMessage"
+      },
+      "description": "Conversation history for iterative vibe coding inside a project."
+    }
+  }
+}

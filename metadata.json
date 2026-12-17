@@ -1,0 +1,6 @@
+{
+  "name": "Vibe Studio",
+  "description": "Studio de vibe coding portable sur mobile avec génération IA Gemini, éditeur de code et aperçu live.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Vibe Studio</string>
+    <string name="studio_tagline">Studio de vibe coding portable avec IA Gemini et aperçu interactif en direct</string>
+    <string name="sign_in_with_google">Continuer avec Google</string>
+    <string name="sign_out">Déconnexion</string>
+    <string name="status_online">En ligne</string>
+    <string name="status_offline">Hors ligne</string>
+    <string name="internet_required_banner">Connexion Internet requise pour l\'assistant IA et la synchronisation cloud.</string>
+    <string name="new_vibe_title">Nouveau Vibe</string>
+    <string name="new_vibe_hint">Décrivez l\'application, le jeu ou l\'interface à créer…</string>
+    <string name="generate_action">Générer</string>
+    <string name="recent_projects_title">Mes Projets</string>
+    <string name="empty_projects_title">Aucun projet pour l\'instant</string>
+    <string name="empty_projects_subtitle">Décrivez une idée ci-dessus ou choisissez un modèle rapide pour lancer votre premier vibe.</string>
+    <string name="tab_vibe">Vibe IA</string>
+    <string name="tab_preview">Aperçu</string>
+    <string name="tab_code">Code</string>
+    <string name="cd_back">Retour aux projets</string>
+    <string name="cd_export_html">Exporter ou partager le code HTML</string>
+    <string name="cd_reload_preview">Recharger l\'aperçu</string>
+    <string name="cd_copy_code">Copier le code</string>
+    <string name="cd_delete_project">Supprimer le projet</string>
+    <string name="cd_sign_out">Se déconnecter</string>
+    <string name="cd_send_prompt">Envoyer l\'instruction à l\'IA</string>
+    <string name="cd_hero_banner">Illustration du studio de développement mobile Vibe Studio</string>
+    <string name="cd_studio_logo">Logo Vibe Studio</string>
+</resources>
